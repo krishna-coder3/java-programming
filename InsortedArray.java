@@ -2,7 +2,7 @@ class InsortedArray
 {
     public static void main(String[] args) {
         System.out.println("welcome to array Sorting Check  post\n");
-        int[] numArr = Arrayuti.inputArray();
+        int[] numArr = Arrayuti.inputArray(); // this is Arrayutility class method  matlab ye class dusri he isase join he 
         boolean isInc = isIncreasing(numArr);
         boolean isDec = isDecreasing(numArr);
         if(isInc || isDec)
